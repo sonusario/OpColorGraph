@@ -40,11 +40,13 @@ html, body {
   overscroll-behavior: none;
 }
 
+/* Pinned to the window's edges rather than sized with 100dvh, which an
+   installed copy on Android could keep stale after a reload. */
 body {
   display: grid;
   grid-template-rows: 40px 1fr;
-  height: 100vh;
-  height: 100dvh;
+  position: fixed;
+  inset: 0;
   overflow: hidden;
 }
 
